@@ -14,7 +14,7 @@ double rad2deg(double rad)
     return rad * 180.0 / PI;
 }
 
-// รับ: ความยาวเวกเตอร์ 1, ความยาวเวกเตอร์ 2, มุม 1 (rad), มุม 2 (rad)
+
 double findXComponent(double l1, double l2, double a1, double a2)
 {
     return l1 * cos(a1) + l2 * cos(a2);
